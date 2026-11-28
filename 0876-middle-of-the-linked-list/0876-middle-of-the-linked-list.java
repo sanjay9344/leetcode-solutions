@@ -11,13 +11,13 @@
 class Solution {
     public ListNode middleNode(ListNode head) {
         ListNode curr = head;
-        int count =0;
-        while(curr!= null){
+        int count =1;
+        while(curr.next != null){
             curr = curr.next;
             count ++;
         }
-        int sum = count /2;
-        count = 0;
+        int sum = count/2 + 1;
+        count = 1;
         ListNode temp = head;
          curr = head;
          while(curr!= null){
